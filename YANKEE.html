@@ -1,0 +1,89 @@
+<Doctype html> 
+<html lang="en">
+  <head>
+      <meta charset="UTF-8"/>
+      <meta name="viewport" content="width=device-width,initial-scale=1" />
+     <title>Professional Blog</title>
+     <link rel="stylesheet"href="css/style.css"/> 
+     <link rel="BREW.HTML"/>
+  </head>
+  <body>
+      <header>
+          <nav>
+              <ul id="nav-list">
+                  <li><a href="#home"data-link>Home</a></li>
+                   <li><a href="#about"data-link>About</a></li>
+                   <li><a href="#services"data-link>Services</a></li>
+                   <li><a href="#Blog"data-link>Blog</a></li>
+                   <li><a href="#contact"data-link>Contact</a></li>
+              </ul>
+          </nav>
+      </header>
+      <main id="app">
+          <!--Dynamic content loads here-->
+      </main>
+
+      <script src="js/router.js"></script>
+      <script src="js/api.js"></script>
+      <script src="js/main.js"></script>
+  </body>
+</html>
+ <style>
+  body {
+      font-family: Arial,sans-serif;
+      margin: 0;padding: 0;
+  }
+
+  header{
+      background:#222;
+      padding:1rem;
+  }
+  nav ul{
+      list-style: none;
+      display: flex;
+      gap:1rem;
+      justify-content: center;
+  }
+  nav a{
+      color:white;
+      text-decoration: none;
+      font-weight: bold;
+  }
+  nav a:hover{
+      text-decoration: underline;
+  }
+
+  main{
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+  }
+  .blog-post{
+      border-bottom: 1px solid #ddd;
+      margin-bottom: 2rem;
+      padding-bottom: 1rem;
+  }
+  .blog-post img{
+    max-width: 100%;
+    height: auto;
+  }
+ </style>
+
+ <h1> Welcome to Our Home Page</h1>
+           <p> This is a professional blog site made with vanilla javascript.</p>
+    <h1>About Us</h1>
+         <p>We are passionate developers creating awesome projects.</p>
+<h1>Services</h1>
+        <ul>
+            <li>Web Development</li>
+            <li>Consulting</li>
+            <li>SEO Optimization</li>
+        </ul>
+    <h1>Contact Us</h1>
+           <form id="contact-form">
+            <label>Name: <input type="text" name="name" required/></label><br/><br/>
+                  <label>Email:<input type="email" name="email" required/></label><br/><br/>
+                    <label>Message:<br/>
+                    <textarea name="Message"required></textarea>
+                    </label><br/><br></form>
+                     <A href="BREW .html"onmouseover="window.status='hi there!';return true">submit</A>

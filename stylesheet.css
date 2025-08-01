@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: rgb(0, 98, 255);
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2em;
+}
+article{
+    background-color: rgb(105, 195, 255);
+    margin-bottom: 20px;
+    padding: 20px;
+    width: 80%;
+    border: 1px snow;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+footer{
+    background-color: black;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    clear: both;
+}

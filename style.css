@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+body{
+    height: 80%;
+}
+
+.menu-btn{
+    color: hsl(248, 88%, 27%);
+    font-size: 23px;
+    cursor: pointer;
+    display:none;
+}
+
+.navbar{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    position: sticky;
+    top: 0%;
+    z-index: 600;
+    background-color: hsl(252, 81%, 46%);
+}
+.navbar .logo h1{
+    color: hwb(175 4% 91%);
+    border-bottom: 4px solid #120703;
+}
+.navbar .menu li{
+    list-style: inherit;
+    display: inline-block;
+}
+.navbar .menu li a{
+    display: block;
+    margin-left: 20px;
+    color: hsl(180, 13%, 6%);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+.navbar .menu li a i{
+    color: rgb(39, 37, 37);
+}
+.navbar .menu li a:hover{
+    color: rgb(51, 49, 49);
+}
+
+.content{
+    background-image: url(img/#);
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 0 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: hsl(173, 33%, 5%);
+    height: 100vh;
+}
+
+.content h1{
+    font-size: 40px;
+}
+.content p{
+    font-size: 20px;
+}
+.content button{
+    margin-top: 30px;
+    padding: 12px 26px;
+    border: none;
+    background: black;
+    color: white;
+    font-size: 20px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+.head{
+    text-align: center;
+    padding: 50px 0;
+    color: hsl(175, 49%, 9%);
+}
+
+.sec{
+    padding: 10px 5%;
+}
+.product{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+.product .card{
+    width: 230px;
+    background: lab(26.65% 60.91 -86.94);
+    box-shadow: 0 10px 20px rgb(0, 0, 0, 0.3);
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+.product .card img{
+    height: 250px;
+    width: 100%;
+}
+.product .card .desc{
+    padding: 5px 20px;
+    opacity: 0.8;
+}
+.product .card .title{
+    font-weight: 700;
+    font-size: 20px;
+    color: hsl(176, 55%, 6%);
+    padding: 0 5px;
+}
+.product .card .box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px;
+}
+.product .card .box .price{
+    color: #1a1412;
+    font-size: 18px;
+    font-weight: bold;
+}
+.product .card .box .btn{
+    font-size: 13px;
+    color: #120906;
+    padding: 4px 11px;
+    font-weight: 700;
+    border: 1px solid;
+    border-radius: 15px;
+}
+.product .card .box .btn:hover{
+    cursor: pointer;
+    background-color: #1a100c;
+    color: white;
+}
+footer{
+    background-color: #f3f4f6;
+    height: 10vh;
+}
+footer p{
+    text-align: center;
+    line-height: 10vh;
+}
+footer p a{
+    text-decoration: none;
+    color: hsl(251, 88%, 27%);
+    font-weight: 500;
+}
